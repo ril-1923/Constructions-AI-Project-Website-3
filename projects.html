@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - BuildCorp</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-hard-hat me-2"></i>BuildCorp
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="projects.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="feedback.html">Feedback</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-primary text-white px-3 ms-2" href="register.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header bg-primary text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Home</a></li>
+                            <li class="breadcrumb-item active text-white">Projects</li>
+                        </ol>
+                    </nav>
+                    <h1 class="display-4 mb-3">Our Projects</h1>
+                    <p class="lead">Explore our portfolio of successful construction projects across various sectors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Filters -->
+    <section class="project-filters py-4 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="d-flex justify-content-center flex-wrap gap-2">
+                        <button class="btn btn-outline-primary filter-btn active" data-filter="all">All Projects</button>
+                        <button class="btn btn-outline-primary filter-btn" data-filter="residential">Residential</button>
+                        <button class="btn btn-outline-primary filter-btn" data-filter="commercial">Commercial</button>
+                        <button class="btn btn-outline-primary filter-btn" data-filter="infrastructure">Infrastructure</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Gallery -->
+    <section class="projects-gallery py-5">
+        <div class="container">
+            <div class="row g-4" id="projectsContainer">
+                <!-- Residential Projects -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="residential">
+                    <div class="project-card">
+                        <img src="https://images.pexels.com/photos/1438832/pexels-photo-1438832.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Luxury Residences" class="project-image">
+                        <div class="project-overlay">
+                            <h5>Luxury Residences</h5>
+                            <p>Downtown District</p>
+                            <button class="btn btn-light btn-sm" onclick="openProjectModal('luxury-residences')">View Details</button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Luxury Residences</h5>
+                            <p class="card-text">Premium residential development with 200 luxury apartments and world-class amenities.</p>
+                            <div class="project-meta">
+                                <span class="badge bg-success">Completed</span>
+                                <span class="text-muted">Q3 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 project-item" data-category="residential">
+                    <div class="project-card">
+                        <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Family Homes" class="project-image">
+                        <div class="project-overlay">
+                            <h5>Family Homes</h5>
+                            <p>Suburban Area</p>
+                            <button class="btn btn-light btn-sm" onclick="openProjectModal('family-homes')">View Details</button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Family Homes</h5>
+                            <p class="card-text">Custom-built single-family homes designed for modern family living.</p>
+                            <div class="project-meta">
+                                <span class="badge bg-primary">In Progress</span>
+                                <span class="text-muted">Q4 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Commercial Projects -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="commercial">
+                    <div class="project-card">
+                        <img src="https://images.pexels.com/photos/280229/pexels-photo-280229.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Metro Office Complex" class="project-image">
+                        <div class="project-overlay">
+                            <h5>Metro Office Complex</h5>
+                            <p>Business District</p>
+                            <button class="btn btn-light btn-sm" onclick="openProjectModal('metro-office')">View Details</button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Metro Office Complex</h5>
+                            <p class="card-text">15-story commercial building with modern architecture and sustainable design.</p>
+                            <div class="project-meta">
+                                <span class="badge bg-success">Completed</span>
+                                <span class="text-muted">Q2 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 project-item" data-category="commercial">
+                    <div class="project-card">
+                        <img src="https://images.pexels.com/photos/1586298/pexels-photo-1586298.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Shopping Center" class="project-image">
+                        <div class="project-overlay">
+                            <h5>Shopping Center</h5>
+                            <p>City Center</p>
+                            <button class="btn btn-light btn-sm" onclick="openProjectModal('shopping-center')">View Details</button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Shopping Center</h5>
+                            <p class="card-text">Modern retail complex with 150 stores and entertainment facilities.</p>
+                            <div class="project-meta">
+                                <span class="badge bg-success">Completed</span>
+                                <span class="text-muted">Q1 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Infrastructure Projects -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="infrastructure">
+                    <div class="project-card">
+                        <img src="https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Riverside Bridge" class="project-image">
+                        <div class="project-overlay">
+                            <h5>Riverside Bridge</h5>
+                            <p>City Connection</p>
+                            <button class="btn btn-light btn-sm" onclick="openProjectModal('riverside-bridge')">View Details</button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Riverside Bridge</h5>
+                            <p class="card-text">500-meter steel bridge connecting two city districts over the river.</p>
+                            <div class="project-meta">
+                                <span class="badge bg-primary">In Progress</span>
+                                <span class="text-muted">Q1 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 project-item" data-category="infrastructure">
+                    <div class="project-card">
+                        <img src="https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Highway Extension" class="project-image">
+                        <div class="project-overlay">
+                            <h5>Highway Extension</h5>
+                            <p>Interstate Route</p>
+                            <button class="btn btn-light btn-sm" onclick="openProjectModal('highway-extension')">View Details</button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Highway Extension</h5>
+                            <p class="card-text">25-kilometer highway extension with modern traffic management systems.</p>
+                            <div class="project-meta">
+                                <span class="badge bg-success">Completed</span>
+                                <span class="text-muted">Q4 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="testimonials py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">What Our Clients Say</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="testimonial-card text-center p-4">
+                        <img src="https://images.pexels.com/photos/1438081/pexels-photo-1438081.jpeg?auto=compress&cs=tinysrgb&w=150" alt="John Smith" class="testimonial-avatar mb-3">
+                        <blockquote class="mb-3">"BuildCorp delivered our office complex ahead of schedule and within budget. Their attention to detail is exceptional."</blockquote>
+                        <cite class="fw-bold">John Smith<br><small class="text-muted">CEO, Tech Solutions Inc.</small></cite>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="testimonial-card text-center p-4">
+                        <img src="https://images.pexels.com/photos/1239288/pexels-photo-1239288.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Sarah Johnson" class="testimonial-avatar mb-3">
+                        <blockquote class="mb-3">"The team's professionalism and expertise made our residential project a smooth experience from start to finish."</blockquote>
+                        <cite class="fw-bold">Sarah Johnson<br><small class="text-muted">Homeowner</small></cite>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="testimonial-card text-center p-4">
+                        <img src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Michael Brown" class="testimonial-avatar mb-3">
+                        <blockquote class="mb-3">"Outstanding infrastructure work. The bridge project has significantly improved our city's connectivity."</blockquote>
+                        <cite class="fw-bold">Michael Brown<br><small class="text-muted">City Planning Director</small></cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div class="modal fade" id="projectModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Project Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="modalBody">
+                    <!-- Project details will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5><i class="fas fa-hard-hat me-2"></i>BuildCorp</h5>
+                    <p>Building the future with integrity since 1999. Your trusted partner for all construction needs.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50">Home</a></li>
+                        <li><a href="projects.html" class="text-white-50">Projects</a></li>
+                        <li><a href="contact.html" class="text-white-50">Contact</a></li>
+                        <li><a href="feedback.html" class="text-white-50">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6>Services</h6>
+                    <ul class="list-unstyled">
+                        <li><span class="text-white-50">Residential Construction</span></li>
+                        <li><span class="text-white-50">Commercial Projects</span></li>
+                        <li><span class="text-white-50">Infrastructure</span></li>
+                        <li><span class="text-white-50">Renovation</span></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6>Contact Info</h6>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i>123 Construction Ave, Builder City</li>
+                        <li><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope me-2"></i>info@buildcorp.com</li>
+                        <li><i class="fas fa-clock me-2"></i>Mon-Fri: 8AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2024 BuildCorp. All rights reserved. Built with integrity.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
